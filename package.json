@@ -52,5 +52,11 @@
   "main": "index.js",
   "author": "Esubalew Chekol",
   "license": "ISC",
-  "keywords": []
+  "keywords": [],
+  "overrides": {
+    "@svgr/plugin-svgo": "^8.1.0",
+    "css-select": "^7.0.0",
+    "domutils": "^4.1.0",
+    "htmlparser2": "^12.0.0"
+  }
 }
